@@ -1,0 +1,16 @@
+# MCP client config entry for the local Blender bridge.
+#
+# Add this to your MCP client's server list — e.g. ~/.config/mcp/servers.yml —
+# and point `command` at wherever you installed the mcp-for-blender server.
+# It talks to the Blender addon socket on 127.0.0.1:9876 over stdio.
+# Start Blender first with infra/start-blender-mcp.sh.
+
+servers:
+  blender:
+    transport: stdio
+    command: "~/tools/mcp-for-blender/bin/mcp-for-blender"
+    args:
+      - "--host"
+      - "127.0.0.1"
+      - "--port"
+      - "9876"
